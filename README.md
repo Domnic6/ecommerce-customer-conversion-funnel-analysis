@@ -1,6 +1,6 @@
 # Ecommerce Customer Conversion Funnel & Drop-off Analysis
 
-This project analyzes the ecommerce customer journey using the **thelook_ecommerce** Google BigQuery public dataset.The goal of the analysis is to understand how users move through the purchase funnel and identify where the largest customer drop-offs occur.
+This project analyzes the ecommerce customer journey using the **thelook_ecommerce** Google BigQuery Public Dataset. The goal of the analysis is to understand how users move through the purchase funnel and identify where the largest customer drop-offs occur.
 
 The project builds SQL pipelines to transform raw behavioral and transactional data into structured funnel metrics, which are then visualized in **Power BI** to analyze conversion efficiency and long-term customer behavior trends.
 
@@ -29,7 +29,7 @@ The project builds SQL pipelines to transform raw behavioral and transactional d
 
 - **View -> Cart Conversion Rate:** 60.6%
 - **Cart -> Purchase Conversion Rate:** 17.1%
-- **Overall Purchase Conversion Rate:** 12.7
+- **Overall Purchase Conversion Rate:** 12.7%
 
 ---
 
@@ -45,6 +45,13 @@ The project builds SQL pipelines to transform raw behavioral and transactional d
 ## Repository Contains
 - `converison_funnel_queries.sql` -- SQL queries used to build funnel tracking metrics and conversion rate calculations.
 - `Converison Funnel Dashboard.png` -- Power BI dashboard visualizing funnel performance, drop-off rates, and long-term conversion trends.
+
+---
+
+## Dataset
+
+Source: Google BigQuery Public Dataset
+Dataset Name: thelook_ecommerce
 
 
 
