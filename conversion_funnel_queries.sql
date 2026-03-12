@@ -1,3 +1,7 @@
+--Ecommerce Customer Conversion Funnel Analysis
+--Dataset: thelook_ecommerce
+--Platform: Google BigQuery
+
 --1. FACT TABLE : ALL ORDER ITEMS
 --Purpose : Cleaned transaction - level base table used for downstream analysis
 
@@ -76,3 +80,4 @@ ON pv.month = ac.month
 LEFT JOIN purchases pu
 ON pv.month = pu.month
 ORDER BY pv.month;
+
